@@ -1,0 +1,11 @@
+# Private job-search material (CV sources, application drafts, cover letters,
+# interview notes, scratch files). This repository is public and is published
+# by GitHub Pages, so none of it may ever be committed.
+/job-search/
+
+# Former locations of the same folders, kept ignored in case a tool recreates them.
+/interview-atlas/
+/CV_Yilan_Chen/
+/output/applications/
+/output/pdf/
+/tmp/

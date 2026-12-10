@@ -12,6 +12,15 @@
   let viewportWidth;
   let scheduled = false;
 
+  // Scroll the link rail, never the page, until the link is clear of both rail edges:
+  // 40px leaves room for its focus ring and lets the next label show.
+  function reveal(link) {
+    const rail = navigation.getBoundingClientRect();
+    const box = link.getBoundingClientRect();
+    if (box.left < rail.left + 40) navigation.scrollLeft += box.left - rail.left - 40;
+    else if (box.right > rail.right - 40) navigation.scrollLeft += box.right - rail.right + 40;
+  }
+
   function update() {
     scheduled = false;
     const resized = window.innerWidth !== viewportWidth;
@@ -24,24 +33,19 @@
     for (const section of sections) {
       if (section.target.getBoundingClientRect().top <= offset + 8) current = section;
     }
-    // Short final sections cannot reach the top before the page ends.
+    // Short final sections cannot reach the top before the page ends. There, keep the
+    // section named in the URL (a nav link or a deep link) unless the reader is past it.
     const pageHeight = document.documentElement.scrollHeight;
     if (window.scrollY > 0 && window.scrollY + window.innerHeight >= pageHeight - 2) {
-      current = sections[sections.length - 1];
+      const requested = sections.find(section => section.link.hash === window.location.hash);
+      current = sections.indexOf(requested) >= sections.indexOf(current) ? requested : sections[sections.length - 1];
     }
     if (current.link === currentLink && !resized) return;
 
     for (const section of sections) section.link.removeAttribute('aria-current');
     current.link.setAttribute('aria-current', 'location');
     currentLink = current.link;
-
-    // Reveal the active mobile link without moving the page vertically.
-    if (horizontal) {
-      const rail = navigation.getBoundingClientRect();
-      const link = currentLink.getBoundingClientRect();
-      if (link.left < rail.left) navigation.scrollLeft += link.left - rail.left - 4;
-      else if (link.right > rail.right) navigation.scrollLeft += link.right - rail.right + 4;
-    }
+    if (horizontal) reveal(currentLink);
   }
 
   function scheduleUpdate() {
@@ -50,6 +54,10 @@
     window.requestAnimationFrame(update);
   }
 
+  // Keyboard focus only: scrolling the rail under a mouse press would move the link away from the pointer.
+  navigation.addEventListener('focusin', event => {
+    if (event.target.matches(':focus-visible')) reveal(event.target);
+  });
   window.addEventListener('scroll', scheduleUpdate, { passive: true });
   window.addEventListener('resize', scheduleUpdate);
   window.addEventListener('hashchange', scheduleUpdate);
