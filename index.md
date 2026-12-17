@@ -102,8 +102,8 @@ I pursue this goal by developing better learning algorithms, establishing their 
 I develop reinforcement learning and on-policy distillation methods that help reasoning models and agents learn more effectively from teacher supervision and task feedback. My work aligns token-level learning signals with task rewards, connects distillation to RL advantage estimation, and uses privileged training information to improve agent learning.
 
 <div class="research-papers">
-  <a href="https://arxiv.org/abs/2610.14572" title="NeurIPS 2026 PretoPost Workshop">Reward-Aligned Distillation (Preprint 2026)</a>
-  <a href="https://arxiv.org/abs/2610.18883" title="NeurIPS 2026 PretoPost Workshop">Token Utility (Preprint 2026)</a>
+  <a href="https://arxiv.org/abs/2610.14572">Reward-Aligned Distillation (ICLR 2027)</a>
+  <a href="https://arxiv.org/abs/2610.18883">Token Utility (ICLR 2027)</a>
   <a href="https://openreview.net/pdf?id=R1peldcnUL" title="NeurIPS 2026 PretoPost Workshop">PINT (Preprint 2026)</a>
 </div>
 
@@ -146,7 +146,7 @@ I study how data, optimization, and model structure determine learning efficienc
 I investigate what knowledge neural networks acquire and how it is represented and transferred across models and tasks. My work studies relationships between fine-tuned representations, improves automated neuron explanations, and quantifies concepts learned through distillation.
 
 <div class="research-papers">
-  <a href="https://arxiv.org/abs/2402.03660">Cross-Task Linearity (ICML 2024)</a>
+  <a href="https://proceedings.mlr.press/v235/zhou24e.html">Cross-Task Linearity (ICML 2024)</a>
   <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9864081" title="Quantifying the Knowledge in a DNN to Explain Knowledge Distillation for Classification">Quantifying Knowledge in a DNN (TPAMI 2023)</a>
   <a href="https://arxiv.org/abs/2310.06200" title="NeurIPS 2023 Workshop on Attributing Model Behavior at Scale">Automated Neuron Explanations (NeurIPS Workshop 2023)</a>
 </div>
