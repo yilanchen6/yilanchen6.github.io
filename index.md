@@ -323,5 +323,5 @@ Advisor: [Arya Mazumdar](https://mazumdar.ucsd.edu/)
 ## Professional Service
 - Conference Reviewer: ICML, NeurIPS, ICLR
 - Area Chair: ICLR 2026 DeLTa Workshop
-- Journal Reviewer: Journal of Optimization Theory and Applications (JOTA)
+- Journal Reviewer: Journal of Machine Learning Research (JMLR), Journal of Optimization Theory and Applications (JOTA)
 <!-- - Program Committee: AAAI 2023 Workshop MLmDS -->
