@@ -139,6 +139,7 @@ a {
   margin-bottom: 0; padding: 0.875rem 0; border-bottom: 1px solid var(--border-color);
   .experience-header, .education-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
   h3 { margin: 0; font-size: 1rem; font-weight: 600; }
+  .experience-header small { display: inline-block; color: var(--muted-color); font-size: 0.875rem; font-weight: 400; letter-spacing: normal; }
   p { margin: 0.2rem 0 0; font-size: 0.9375rem; }
   .experience-date, .education-date { flex-shrink: 0; margin: 0; color: var(--muted-color); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
   .experience-topic { color: var(--muted-color); }

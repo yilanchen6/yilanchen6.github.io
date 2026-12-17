@@ -185,7 +185,7 @@ Host: [Vijay Lingam](https://www.linkedin.com/in/vijaylingam)
 
 <article class="experience-entry" markdown="1">
 <header class="experience-header">
-  <h3>Google Research</h3>
+  <h3>Google Research — GenAI BigML <small>(Team now part of Google DeepMind)</small></h3>
   <p class="experience-date">Jun. – Sep. 2025</p>
 </header>
 <p>Student Researcher · New York, USA</p>
